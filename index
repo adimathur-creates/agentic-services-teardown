@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agentic Services in Bharat — Teardown & Growth Experiments · Aditya Mathur</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1a1a1a; --soft:#555; --faint:#8a8a8a; --line:#e7e4dd;
+    --bg:#fbfaf7; --card:#fff; --accent:#b3431f; --accent-soft:#fbeee7;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--ink);
+    font-family:"Source Serif 4",Georgia,serif;
+    font-size:18px; line-height:1.62; -webkit-font-smoothing:antialiased;
+    padding:0 20px;
+  }
+  .wrap{max-width:720px; margin:0 auto; padding:72px 0 96px}
+  .eyebrow{
+    font-family:"Inter Tight",sans-serif; font-weight:600; font-size:12px;
+    letter-spacing:.14em; text-transform:uppercase; color:var(--accent); margin-bottom:18px;
+  }
+  h1{
+    font-family:"Inter Tight",sans-serif; font-weight:700; font-size:38px;
+    line-height:1.12; letter-spacing:-.02em; margin-bottom:20px;
+  }
+  .standfirst{font-size:20px; color:var(--soft); line-height:1.55; margin-bottom:26px}
+  .byline{
+    font-family:"Inter Tight",sans-serif; font-size:14px; color:var(--faint);
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+    padding:14px 0; margin-bottom:46px;
+  }
+  .byline a{color:var(--accent); text-decoration:none}
+  .byline a:hover{text-decoration:underline}
+  h2{
+    font-family:"Inter Tight",sans-serif; font-weight:700; font-size:13px;
+    letter-spacing:.12em; text-transform:uppercase; color:var(--accent);
+    margin:54px 0 8px;
+  }
+  h3{
+    font-family:"Inter Tight",sans-serif; font-weight:600; font-size:24px;
+    letter-spacing:-.01em; margin:40px 0 14px; line-height:1.2;
+  }
+  h4{
+    font-family:"Inter Tight",sans-serif; font-weight:600; font-size:19px;
+    margin:30px 0 10px;
+  }
+  p{margin-bottom:18px}
+  strong{font-weight:600}
+  .lede-rule{width:48px; height:3px; background:var(--accent); border:0; margin:0 0 34px}
+  .callout{
+    background:var(--accent-soft); border-left:3px solid var(--accent);
+    padding:20px 24px; border-radius:0 6px 6px 0; margin:26px 0; font-size:17px;
+  }
+  .callout strong{color:var(--accent)}
+  table{
+    width:100%; border-collapse:collapse; margin:24px 0; font-size:14.5px;
+    font-family:"Inter Tight",sans-serif;
+  }
+  th,td{text-align:left; padding:11px 12px; border-bottom:1px solid var(--line); vertical-align:top}
+  th{
+    font-weight:600; font-size:11.5px; letter-spacing:.06em; text-transform:uppercase;
+    color:var(--faint); border-bottom:1.5px solid var(--ink);
+  }
+  td:first-child{font-weight:600; color:var(--ink)}
+  tr:last-child td{border-bottom:none}
+  .exp{
+    background:var(--card); border:1px solid var(--line); border-radius:10px;
+    padding:26px 28px; margin:22px 0; box-shadow:0 1px 2px rgba(0,0,0,.03);
+  }
+  .exp h4{margin-top:0}
+  .meta{list-style:none; margin:14px 0 0; padding:0}
+  .meta li{
+    font-family:"Inter Tight",sans-serif; font-size:14.5px; line-height:1.5;
+    padding:7px 0; border-top:1px dashed var(--line); color:var(--soft);
+  }
+  .meta li:first-child{border-top:none}
+  .meta b{
+    font-weight:600; color:var(--ink); display:inline-block; min-width:128px;
+  }
+  .kill b{color:var(--accent)}
+  ul.plain{margin:0 0 18px 22px}
+  ul.plain li{margin-bottom:8px}
+  .foot{
+    margin-top:64px; padding-top:22px; border-top:1px solid var(--line);
+    font-family:"Inter Tight",sans-serif; font-size:14px; color:var(--faint);
+  }
+  .foot a{color:var(--accent); text-decoration:none}
+  em.note{color:var(--faint); font-style:italic}
+  @media(max-width:560px){
+    body{font-size:17px}
+    h1{font-size:30px}
+    .wrap{padding:48px 0 64px}
+    th,td{padding:9px 8px; font-size:13px}
+    .meta b{min-width:104px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="eyebrow">Self-directed market teardown</div>
+  <h1>Agentic services in Bharat: where the white space is, and three ways to test it cheap</h1>
+  <p class="standfirst">A teardown of the on-demand and home-services landscape, and three hyper-local growth experiments designed to disconfirm the core "agentic" thesis in under four weeks each — written the way I'd want a candidate to think before I handed them my hardest problem.</p>
+  <div class="byline">
+    Aditya Mathur · Bengaluru · <a href="mailto:adityamathur2004@gmail.com">adityamathur2004@gmail.com</a> · <a href="https://linkedin.com/in/adityaamathur">linkedin.com/in/adityaamathur</a>
+  </div>
+
+  <h2>The brief I set myself</h2>
+  <p>If I were hiring for the CEO's office of a consumer-AI startup whose thesis is "take the mental load of everyday tasks to zero," I'd want to know one thing about a candidate fast: <strong>can they take a vague market and return a decision?</strong> Not a summary — a decision, with a number attached and a clear condition for being wrong.</p>
+  <p>So I gave myself the actual job. I mapped the competitive field, found where the agentic bet is genuinely defensible versus where it's a feature anyone can copy, and designed three experiments a founder could run this month to find out whether the thesis is real before spending a rupee scaling it.</p>
+
+  <h2>Part 1 — Competitor teardown</h2>
+  <p>I scored five adjacent players on the four dimensions that actually decide an agentic-services bet: <strong>task breadth</strong> (how much of everyday life they cover), <strong>autonomy</strong> (how much the user must specify versus the system deciding), <strong>hyper-local density</strong> (supply inside a 2–3 km radius), and <strong>retention hook</strong> (what brings a user back without a discount).</p>
+
+  <table>
+    <thead>
+      <tr><th>Player</th><th>Owns</th><th>Breadth</th><th>Autonomy</th><th>Density</th><th>Retention hook</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Swiggy (Instamart + Genie)</td><td>Food, groceries, parcel</td><td>High</td><td>Low</td><td>Very high</td><td>Habit + wallet + One</td></tr>
+      <tr><td>Zepto</td><td>10-min groceries</td><td>Medium</td><td>Low</td><td>Very high</td><td>Speed + price</td></tr>
+      <tr><td>Urban Company</td><td>Scheduled home services</td><td>Medium</td><td>Low</td><td>Medium</td><td>Trust + ratings</td></tr>
+      <tr><td>Dunzo</td><td>Errands, pickup/drop</td><td>High</td><td>Low</td><td>Falling</td><td>Weak — no moat</td></tr>
+      <tr><td>Pronto / Snabbit</td><td>10-min home help</td><td>Low–Med</td><td>Low</td><td>Building</td><td>Convenience (early)</td></tr>
+    </tbody>
+  </table>
+
+  <h4>What the table says, read as a hiring manager would</h4>
+  <p><strong>Everyone is reactive; nobody is agentic.</strong> The autonomy column is uniformly low. Every player waits for the user to specify the task in full. None anticipate ("you order milk every Tuesday — want me to handle it?") or chain ("you booked a haircut; your usual cab to get there is booked too"). That uniform weakness <em>is</em> the white space the thesis points at — and it's the only column a new entrant can win without outspending incumbents on supply.</p>
+
+  <div class="callout">
+    <strong>Dunzo is the cautionary tale.</strong> Broad task coverage, no retention hook, no density discipline — it burned cash and lost the market. The lesson for this bet: breadth without a moat is a liability, not an asset. The moat here is <strong>memory, not menu</strong> — a system that remembers your recurring life-admin and removes the decision, not one that adds another icon to a grid.
+  </div>
+
+  <h2>Part 2 — Three experiments to test the thesis cheap</h2>
+  <p>Each runs in <strong>one Bengaluru micro-market</strong> (a 3–4 apartment-cluster radius in, say, Indiranagar or HSR). Each has a single hypothesis, one success metric, a cost ceiling, and a kill condition. They're ordered so the cheapest, most disconfirming test of the <em>core</em> agentic premise runs last and decides the roadmap.</p>
+
+  <div class="exp">
+    <h4>Experiment 1 — The "standing order" wedge</h4>
+    <p>Users will hand over a <strong>recurring</strong> task faster than a one-off, because the value of "never think about this again" is highest where the mental load repeats.</p>
+    <ul class="meta">
+      <li><b>Design</b> 50 households, one cluster. One free month of a single recurring task they pick. Agent confirms on WhatsApp the day before; user replies only to cancel.</li>
+      <li><b>Success metric</b> % who <em>don't</em> cancel across 4 cycles — passive retention = trust in autonomy.</li>
+      <li><b>Cost ceiling</b> ₹50–60k.</li>
+      <li class="kill"><b>Kill if</b> &lt;40% reach cycle 4 — users still want control; the autonomy premise is weak.</li>
+    </ul>
+  </div>
+
+  <div class="exp">
+    <h4>Experiment 2 — Concierge inside the apartment WhatsApp group</h4>
+    <p>Hyper-local community distribution (RWA / apartment groups) converts cheaper than paid digital, because trust is borrowed from the group.</p>
+    <ul class="meta">
+      <li><b>Design</b> 5 apartment-complex admins. One concierge number per group, no app install. Tasks arrive as plain WhatsApp messages, fulfilled manually — Wizard-of-Oz the "agent."</li>
+      <li><b>Success metric</b> CAC vs. a matched paid-Instagram cohort, plus tasks-per-active-user in week 2.</li>
+      <li><b>Cost ceiling</b> ₹30k.</li>
+      <li class="kill"><b>Kill if</b> CAC isn't ≥50% below paid — community distribution isn't the unlock.</li>
+    </ul>
+  </div>
+
+  <div class="exp">
+    <h4>Experiment 3 — The anticipation test (the one that matters)</h4>
+    <p>Users accept <strong>proactively suggested</strong> tasks at a meaningful rate. This is the core agentic bet: if they don't, the product is just another on-demand app.</p>
+    <ul class="meta">
+      <li><b>Design</b> For users with 3+ completed tasks, send one proactive nudge from an observed pattern ("Your usual grocery refill is due — confirm?"). Manual, to test acceptance before building inference.</li>
+      <li><b>Success metric</b> Accept rate on proactive nudges (target ≥25%).</li>
+      <li><b>Cost ceiling</b> Near-zero — uses existing users.</li>
+      <li class="kill"><b>Kill if</b> &lt;15% accept — users want a tool they trigger, not an agent that acts. That forces a strategy rethink, which is exactly why you want to know in week 4, not year 2.</li>
+    </ul>
+  </div>
+
+  <h2>The decision this produces</h2>
+  <p>If Experiment 3 clears, there's real signal that the <em>agentic</em> premise — not just the convenience premise — holds. That's the thing worth raising on and scaling. If it fails, the honest move is to win on density and habit first (the Swiggy/Zepto playbook) and earn the right to be agentic later. Either way, the founder ends the month with a roadmap decision backed by behaviour, not by a deck.</p>
+
+  <p><em class="note">Built as a self-directed exercise. Competitor set and city are illustrative — sharpened on request once the specific category is known.</em></p>
+
+  <div class="foot">
+    Aditya Mathur · 1+ yr at Stripe (cohort/funnel analytics, 0→1 AI product) · <a href="https://linkedin.com/in/adityaamathur">LinkedIn</a> · <a href="mailto:adityamathur2004@gmail.com">Email</a>
+  </div>
+
+</div>
+</body>
+</html>
